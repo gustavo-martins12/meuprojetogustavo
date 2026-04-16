@@ -1,0 +1,31 @@
+/* Configurações Globais [cite: 234, 309] */
+body {
+font-family: Arial, sans-serif; /* */
+margin: 0;
+background-color: #f4f4f4; /* */
+}
+/* Identificando as Áreas Visuais */
+header {
+background-color: #333;
+color: white;
+padding: 20px;
+text-align: center; /* [cite: 234, 292] */
+}
+main {
+padding: 40px;
+min-height: 400px;
+}
+footer {
+background-color: #222;
+color: gray;
+text-align: center;
+padding: 10px;
+}
+/* Estilizando o Botão */
+button {
+background-color: #4CAF50; /* */
+color: white; /* */
+padding: 10px 20px;
+border-radius: 8px; /* [cite: 234, 295] */
+cursor: pointer; /* [cite: 234, 320] */
+}
